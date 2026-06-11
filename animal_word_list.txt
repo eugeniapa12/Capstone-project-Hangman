@@ -1,0 +1,7 @@
+List of animals
+
+"elephant", "giraffe", "penguin", "crocodile", "flamingo",
+    "cheetah", "gorilla", "dolphin", "kangaroo", "chameleon",
+    "leopard", "hamster", "hedgehog", "octopus", "parrot",
+    "jaguar", "vulture", "ostrich", "platypus", "salamander",
+    "armadillo", "chimpanzee", "tiger", "seal", "tiger"
